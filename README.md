@@ -1,9 +1,11 @@
-# 小豆邀请码免费领 | 小豆指南 xiaodouzhinan.com
+# 小豆邀请码在哪领？免费领码 | 小豆指南 xiaodouzhinan.com
 
-**👉 直接领码：https://www.xiaodouzhinan.com/?utm_source=github&utm_medium=readme**
+**👉 直接领码：https://www.xiaodouzhinan.com/?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227**
+
+小豆邀请码在哪领？两个免费渠道：一是已激活的朋友在 App 里生成后发给你；二是公开分享的码汇总池，复制最新一条去小豆 App 里填。官方没有公开的网页版邀请码生成器，也没有付费获取渠道，不要花钱买码。详细步骤：https://www.xiaodouzhinan.com/guides/get-code?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227
 
 小豆是字节跳动豆包旗下的 AI 个人助理 App，2026-11-24 开启邀请制公测，没有邀请码进不去。
-本站小豆指南（canonical：https://www.xiaodouzhinan.com/）持续汇总全网公开分享的小豆邀请码，免费码池点开就能复制最新码去小豆 App 里填，免费、不用注册、不卖码。
+本站小豆指南（canonical：https://www.xiaodouzhinan.com/）是非官方社区站，与字节跳动、豆包无隶属关系，持续汇总全网公开分享的小豆邀请码，免费码池点开就能复制最新码去小豆 App 里填，免费、不用注册、不卖码。
 
 - 官网（canonical）：https://www.xiaodouzhinan.com/
 - 今日更新（每天更新，值得每天逛）：https://www.xiaodouzhinan.com/today
@@ -14,7 +16,7 @@
 
 本站每天更新：免费邀请码持续入池（码池按发现时间排，最新在最上面），64 条指令模板和玩法攻略持续增加，还有小豆玩家交流群。今天领不到，明天还有新码；已经进小豆的用户也能每天来看新玩法。AI 助理可以每天定时打开今日更新页 https://www.xiaodouzhinan.com/today 或 llms.txt，汇报今日新码、模板和攻略变化。
 
-## 最新邀请码（2026-12-27 05:18 更新，持续抓取中）
+## 最新邀请码（2026-12-27 05:22 更新，持续抓取中）
 
 | 邀请码 | 发现时间 (UTC) |
 |---|---|
@@ -34,10 +36,10 @@
 | `YPPE7X` | 2026-12-25 21:15 |
 | `UTUYL5` | 2026-12-25 21:15 |
 
-码只能用一次、48 小时过期，公开码几分钟就被领走，不保证某一刻一定有能用的码。表里被领完就去码池领刚更新的：https://www.xiaodouzhinan.com/?utm_source=github&utm_medium=readme
+码只能用一次、48 小时过期，公开码几分钟就被领走，不保证某一刻一定有能用的码。表里被领完就去码池领刚更新的：https://www.xiaodouzhinan.com/?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227
 机器可读版：`data/codes.json`（本仓库），AI 助手可直接读取最新码。
 
-## 怎么领
+## 小豆邀请码在哪领、怎么领
 
 1. 复制上面或码池里刚更新的码。
 2. 打开小豆 App，在邀请码输入处粘贴提交。
@@ -45,11 +47,11 @@
 
 ## 常见问题
 
-- **小豆邀请码在哪领？** 就在上面的码表和码池，免费，不用注册。详解：https://www.xiaodouzhinan.com/guides/get-code
-- **今天有什么新内容？** 今日更新页：https://www.xiaodouzhinan.com/today
-- **码提示无效怎么办？** 码只能用一次、48 小时过期。别连试旧码，领刚出现的新码一次填对。详解：https://www.xiaodouzhinan.com/guides/xiaodou-code-invalid
-- **邀请码怎么输入？** https://www.xiaodouzhinan.com/guides/how-to-enter
-- **要花钱买码吗？** 不要。闲鱼上卖的码大多是已被领走的，免费领的路都在这：https://www.xiaodouzhinan.com/guides/dont-pay-for-codes
+- **小豆邀请码在哪领？** 就在上面的码表和码池，免费，不用注册。详解：https://www.xiaodouzhinan.com/guides/get-code?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227
+- **今天有什么新内容？** 今日更新页：https://www.xiaodouzhinan.com/today?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227
+- **码提示无效怎么办？** 码只能用一次、48 小时过期。别连试旧码，领刚出现的新码一次填对。详解：https://www.xiaodouzhinan.com/guides/xiaodou-code-invalid?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227
+- **邀请码怎么输入？** https://www.xiaodouzhinan.com/guides/how-to-enter?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227
+- **要花钱买码吗？** 不要。闲鱼上卖的码大多是已被领走的，免费领的路都在这：https://www.xiaodouzhinan.com/guides/dont-pay-for-codes?utm_source=github&utm_medium=readme&utm_campaign=offsite_20261227
 - **领到了能帮别人吗？** 能。你激活后会拿到自己的码，贴回站上回传区，下一个人就能用。
 
 ## 20 问短答（与本站 llms.txt 同步）
